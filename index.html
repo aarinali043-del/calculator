@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width,initial-scale=1">
+	<title>Calculator</title>
+	<link rel="stylesheet" href="style.css">
+</head>
+<body>
+	<div class="calculator mac" role="application" aria-label="Calculator">
+		<div class="mac-bar" aria-hidden="true">
+			<button type="button" class="mac-btn red" data-action="close" aria-label="Close"></button>
+			<button type="button" class="mac-btn yellow" data-action="minimize" aria-label="Minimize"></button>
+			<button type="button" class="mac-btn green" data-action="maximize" aria-label="Maximize"></button>
+		</div>
+		<div class="display">
+			<div id="history" class="history"></div>
+			<input id="output" class="output" type="text" readonly aria-label="Calculator display">
+		</div>
+		<div class="keys">
+			<button class="btn function" data-action="clear">C</button>
+			<button class="btn function" data-action="back">⌫</button>
+			<button class="btn function" data-value="%">%</button>
+			<button class="btn operator" data-value="/">÷</button>
+
+			<button class="btn operator" data-value="(">(</button>
+			<button class="btn operator" data-value=")">)</button>
+			<button class="btn operator" data-value="^">^</button>
+			<button class="btn operator" data-value="*">×</button>
+
+			<button class="btn" data-value="7">7</button>
+			<button class="btn" data-value="8">8</button>
+			<button class="btn" data-value="9">9</button>
+			<button class="btn operator" data-value="-">−</button>
+
+			<button class="btn" data-value="4">4</button>
+			<button class="btn" data-value="5">5</button>
+			<button class="btn" data-value="6">6</button>
+			<button class="btn operator" data-value="+">+</button>
+
+			<button class="btn" data-value="1">1</button>
+			<button class="btn" data-value="2">2</button>
+			<button class="btn" data-value="3">3</button>
+			<button class="btn equals" data-action="equals">=</button>
+
+			<button class="btn" data-value="0">0</button>
+			<button class="btn" data-value=".">.</button>
+			<button class="btn disabled" disabled></button>
+			<button class="btn disabled" disabled></button>
+		</div>
+	</div>
+	<button id="restore" class="restore hidden" type="button">Open Calculator</button>
+	<script src="logic.js"></script>
+</body>
+</html>
+
